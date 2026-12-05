@@ -525,15 +525,16 @@ nav a.active::after {
 
 .hero h1 {
     font-size: clamp(58px,10vw,160px);
-    line-height: .9;
-    letter-spacing: -.085em;
+    line-height: 1;
+    letter-spacing: -.040em;
     margin-bottom: 40px;
 }
 
 .text-mask {
     display: block;
     overflow: hidden;
-    padding-bottom: .1em;
+    padding-bottom: .25em;
+    margin-bottom: -.15em;
 }
 
 .text-mask > span {
