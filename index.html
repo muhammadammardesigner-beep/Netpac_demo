@@ -1,0 +1,1140 @@
+
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="theme-color" content="#100d15">
+
+    <meta name="description" content="NETPAC — Enterprise networking, security, communication and infrastructure solutions across Pakistan.">
+
+    <title>NETPAC® — Engineering a Connected Future</title>
+
+    <!-- FAVICON -->
+    <link rel="icon" type="image/png" href="netpaclogo.png">
+    <link rel="apple-touch-icon" href="netpaclogo.png">
+
+    <!-- GOOGLE FONTS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- THEME SETTINGS -->
+    <script>
+        try {
+            document.documentElement.dataset.theme =
+                localStorage.getItem("netpac-theme") || "dark";
+        } catch (error) {}
+    </script>
+
+    <!-- JAVASCRIPT -->
+    <script src="script.js" defer></script>
+
+</head>
+
+
+<body>
+
+    <!-- LOADING SCREEN -->
+
+    <div id="loader" class="loader">
+        <img src="netpaclogo.png" alt="NETPAC">
+        <div class="loading-line"></div>
+        <span>ENGINEERING THE FUTURE</span>
+    </div>
+
+    <div id="scrollProgress"></div>
+    <div id="cursor"></div>
+
+    <!-- NAVIGATION -->
+
+    <header id="header">
+        <div class="nav-wrapper">
+
+            <a href="#home" class="logo">
+                <img src="netpaclogo.png" alt="NETPAC">
+            </a>
+
+            <nav id="navigation" aria-label="Main navigation">
+                <a href="#home">Home</a>
+                <a href="#about">Company</a>
+                <a href="#solutions">Solutions</a>
+                <a href="#brands">Brands</a>
+                <a href="#products">Products</a>
+                <a href="#presence">Our Presence</a>
+            </nav>
+
+            <div class="nav-actions">
+                <button id="themeToggle" class="icon-button"
+                    aria-label="Switch theme">☀</button>
+
+                <a href="#contact" class="button nav-cta">
+                    Let's Talk <span>↗</span>
+                </a>
+
+                <button id="menuToggle" class="icon-button menu-toggle"
+                    aria-label="Open menu"
+                    aria-expanded="false">☰</button>
+            </div>
+
+        </div>
+    </header>
+
+    <main>
+
+        <!-- HERO -->
+
+        <section id="home" class="hero">
+
+            <canvas id="heroCanvas" aria-hidden="true"></canvas>
+            <div class="hero-grid"></div>
+            <div class="hero-glow"></div>
+
+            <div class="container hero-content">
+
+                <div class="hero-top">
+                    <span class="eyebrow">
+                        <i class="signal"></i>
+                        POWERING PAKISTAN'S DIGITAL FUTURE
+                    </span>
+
+                    <span class="micro">EST. 1997 / PAKISTAN</span>
+                </div>
+
+                <h1>
+                    <span class="text-mask">
+                        <span>Beyond</span>
+                    </span>
+
+                    <span class="text-mask">
+                        <span>connectivity.</span>
+                    </span>
+
+                    <span class="text-mask">
+                        <span class="gradient-text">Beyond limits.</span>
+                    </span>
+                </h1>
+
+                <div class="hero-bottom">
+
+                    <div>
+                        <p>
+                            Building intelligent infrastructure for a
+                            more connected, secure and digitally empowered world.
+                        </p>
+
+                        <div class="button-group">
+                            <a href="#solutions" class="button primary magnetic">
+                                Explore Solutions
+                                <span class="arrow-circle">↗</span>
+                            </a>
+
+                            <a href="#about" class="button secondary">
+                                Discover NETPAC
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="hero-index">
+                        <span>01 — 09</span>
+                        <span>TECHNOLOGY</span>
+                        <span>TRUST</span>
+                        <span>TRANSFORMATION</span>
+                    </div>
+
+                </div>
+
+                <a href="#about" class="scroll-indicator">
+                    <span class="mouse"></span>
+                    SCROLL TO DISCOVER
+                </a>
+
+            </div>
+
+        </section>
+
+        <!-- ANIMATED MARQUEE -->
+
+        <section class="marquee-section" aria-label="Our capabilities">
+            <div id="marquee" class="marquee-track"></div>
+        </section>
+
+        <!-- ABOUT COMPANY -->
+
+        <section id="about" class="section">
+
+            <div class="container">
+
+                <div class="section-label reveal">
+                    <span>01 / THE COMPANY</span>
+                    <span>ESTABLISHED IN 1997</span>
+                </div>
+
+                <div class="split">
+
+                    <h2 class="reveal">
+                        Technology.<br>
+                        Expertise.<br>
+                        <em>Impact.</em>
+                    </h2>
+
+                    <div class="reveal">
+                        <p class="lead">
+                            Connecting global innovation with Pakistan's
+                            evolving technology landscape.
+                        </p>
+
+                        <p class="muted">
+                            NETPAC brings together enterprise networking,
+                            business communications, physical security,
+                            cloud connectivity and infrastructure technologies
+                            to support organizations across Pakistan.
+                        </p>
+
+                        <a href="https://www.netpac.com.pk/"
+                           class="text-link">
+                            Discover Our Company ↗
+                        </a>
+                    </div>
+
+                </div>
+
+                <div class="stats-grid">
+
+                    <article class="stat reveal">
+                        <span>01 / EXPERIENCE</span>
+                        <strong data-count="29" data-suffix="+">29+</strong>
+                        <p>Years of Experience</p>
+                    </article>
+
+                    <article class="stat reveal">
+                        <span>02 / PROJECTS</span>
+                        <strong data-count="10000" data-suffix="+">10,000+</strong>
+                        <p>Projects Delivered</p>
+                    </article>
+
+                    <article class="stat reveal">
+                        <span>03 / DISTRIBUTION</span>
+                        <strong data-count="2000" data-suffix="+">2,000+</strong>
+                        <p>Dealers Nationwide</p>
+                    </article>
+
+                    <article class="stat reveal">
+                        <span>04 / PARTNERSHIPS</span>
+                        <strong data-count="21">21</strong>
+                        <p>Technology Brands</p>
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- SOLUTIONS -->
+
+        <section id="solutions" class="section alternate">
+
+            <div class="container">
+
+                <div class="section-label reveal">
+                    <span>02 / WHAT WE DO</span>
+                    <span>ENTERPRISE TECHNOLOGY</span>
+                </div>
+
+                <div class="split section-heading">
+
+                    <h2 class="reveal">
+                        Built for<br>
+                        <em>what's next.</em>
+                    </h2>
+
+                    <p class="lead reveal">
+                        Comprehensive technology solutions designed
+                        around the demands of modern businesses.
+                    </p>
+
+                </div>
+
+                <div id="solutionGrid" class="solution-grid"></div>
+
+            </div>
+
+        </section>
+
+        <!-- CINEMATIC FEATURE -->
+
+        <section class="manifesto">
+
+            <div class="orbital-system" aria-hidden="true">
+                <div class="orbit"></div>
+                <div class="orbit"></div>
+                <div class="orbit"></div>
+                <div class="orbit"></div>
+                <div class="orbit"></div>
+            </div>
+
+            <div class="container reveal">
+
+                <span class="eyebrow">THE NETPAC PHILOSOPHY</span>
+
+                <h2>
+                    We don't just<br>
+                    connect networks.<br>
+                    <em>We connect possibilities.</em>
+                </h2>
+
+                <a href="#contact" class="button white-button">
+                    Build the Future With Us ↗
+                </a>
+
+            </div>
+
+        </section>
+
+
+<!-- TECHNOLOGY PARTNERS -->
+
+<section id="brands" class="section">
+
+    <div class="container">
+
+        <div class="section-label reveal">
+            <span>03 / OUR PARTNERS</span>
+            <span>GLOBAL INNOVATION</span>
+        </div>
+
+        <div class="split section-heading">
+
+            <h2 class="reveal">
+                Global brands.<br>
+                <em>Local expertise.</em>
+            </h2>
+
+            <p class="lead reveal">
+                A technology ecosystem that brings leading
+                international brands closer to your business.
+            </p>
+
+        </div>
+
+        <!-- CATEGORY FILTERS -->
+
+        <div id="brandFilters" class="filters reveal">
+
+            <button class="filter active" data-category="All">All</button>
+            <button class="filter" data-category="Networking">Networking</button>
+            <button class="filter" data-category="Security">Security</button>
+            <button class="filter" data-category="Infrastructure">Infrastructure</button>
+            <button class="filter" data-category="Fiber">Fiber</button>
+            <button class="filter" data-category="Energy">Energy</button>
+            <button class="filter" data-category="Communications">Communications</button>
+
+        </div>
+
+        <!-- BRAND LOGOS -->
+
+        <div id="brandGrid" class="brand-grid">
+
+            <!-- TP-LINK -->
+
+            <div class="brand-card" data-category="Networking">
+                <small>NETWORKING</small>
+                <img src="tplink.png" alt="TP-Link">
+                <span class="brand-name">TP-Link</span>
+            </div>
+
+            <!-- MIKROTIK -->
+
+            <div class="brand-card" data-category="Networking">
+                <small>NETWORKING</small>
+                <img src="mikrotik.png" alt="MikroTik">
+                <span class="brand-name">MikroTik</span>
+            </div>
+
+            <!-- HIKVISION -->
+
+            <div class="brand-card" data-category="Security">
+                <small>SECURITY</small>
+                <img src="hikvision.png" alt="Hikvision">
+                <span class="brand-name">Hikvision</span>
+            </div>
+
+            <!-- MIMOSA -->
+
+            <div class="brand-card" data-category="Networking">
+                <small>NETWORKING</small>
+                <img src="mimosa.png" alt="Mimosa">
+                <span class="brand-name">Mimosa</span>
+            </div>
+
+            <!-- SCHNEIDER ELECTRIC -->
+
+            <div class="brand-card" data-category="Infrastructure">
+                <small>INFRASTRUCTURE</small>
+                <img src="schneider.png" alt="Schneider Electric">
+                <span class="brand-name">Schneider Electric</span>
+            </div>
+
+            <!-- BAYNET -->
+
+            <div class="brand-card" data-category="Infrastructure">
+                <small>INFRASTRUCTURE</small>
+                <img src="baynet.png" alt="BAYNET">
+                <span class="brand-name">BAYNET</span>
+            </div>
+
+            <!-- HSGQ -->
+
+            <div class="brand-card" data-category="Fiber">
+                <small>FIBER</small>
+                <img src="hsgq.png" alt="HSGQ">
+                <span class="brand-name">HSGQ</span>
+            </div>
+
+            <!-- ZKTECO -->
+
+            <div class="brand-card" data-category="Security">
+                <small>SECURITY</small>
+                <img src="zkteco.png" alt="ZKTeco">
+                <span class="brand-name">ZKTeco</span>
+            </div>
+
+            <!-- TUMTEC SENDUN -->
+
+            <div class="brand-card" data-category="Fiber">
+                <small>FIBER</small>
+                <img src="tumtec.png" alt="TUMTEC SENDUN">
+                <span class="brand-name">TUMTEC SENDUN</span>
+            </div>
+
+            <!-- MARSRIVA -->
+
+            <div class="brand-card" data-category="Energy">
+                <small>ENERGY</small>
+                <img src="marsriva.png" alt="MARSRIVA">
+                <span class="brand-name">MARSRIVA</span>
+            </div>
+
+           
+
+            <!-- HUAWEI -->
+
+            <div class="brand-card" data-category="Networking">
+                <small>NETWORKING</small>
+                <img src="hikvision.png" alt="Huawei">
+                <span class="brand-name">Huawei</span>
+            </div>
+
+        </div>
+
+        <div class="center-action reveal">
+
+            <a href="https://www.netpac.com.pk/"
+               class="button secondary">
+                Explore Our Official Website ↗
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+        <!-- PRODUCTS -->
+
+        <section id="products" class="section alternate">
+
+            <div class="container">
+
+                <div class="section-label reveal">
+                    <span>04 / PRODUCT ECOSYSTEM</span>
+                    <span>TECHNOLOGY THAT PERFORMS</span>
+                </div>
+
+                <div class="split section-heading">
+
+                    <h2 class="reveal">
+                        Powerful<br>
+                        <em>technology.</em>
+                    </h2>
+
+                    <p class="lead reveal">
+                        Explore networking, fiber, security, communication
+                        and energy product categories.
+                    </p>
+
+                </div>
+
+                <div class="product-toolbar reveal">
+
+                    <div id="productFilters" class="filters"></div>
+
+                    <label class="search-box">
+                        <span>⌕</span>
+                        <input id="productSearch" type="search"
+                            placeholder="Search products..."
+                            aria-label="Search product categories">
+                    </label>
+
+                </div>
+
+                <div id="productGrid" class="product-grid"></div>
+
+                <div class="center-action reveal">
+                    <a href="https://www.netpac.com.pk/"
+                       class="button primary">
+                        Explore Official Catalog
+                        <span class="arrow-circle">↗</span>
+                    </a>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- INDUSTRIES -->
+
+        <section id="industries" class="section">
+
+            <div class="container">
+
+                <div class="section-label reveal">
+                    <span>05 / INDUSTRIES</span>
+                    <span>TECHNOLOGY WITHOUT BOUNDARIES</span>
+                </div>
+
+                <h2 class="reveal">
+                    Empowering<br>
+                    <em>every industry.</em>
+                </h2>
+
+                <div id="industryGrid" class="industry-grid"></div>
+
+            </div>
+
+        </section>
+
+        <!-- WORK PROCESS -->
+
+        <section id="process" class="section alternate">
+
+            <div class="container">
+
+                <div class="section-label reveal">
+                    <span>06 / OUR APPROACH</span>
+                    <span>FROM CONCEPT TO CONNECTION</span>
+                </div>
+
+                <h2 class="reveal">
+                    A smarter way<br>
+                    <em>forward.</em>
+                </h2>
+
+                <div class="process-grid">
+
+                    <article class="process-card reveal">
+                        <span class="process-number">01</span>
+                        <h3>Consult.</h3>
+                        <p>
+                            Understand business goals and identify
+                            infrastructure requirements.
+                        </p>
+                    </article>
+
+                    <article class="process-card reveal">
+                        <span class="process-number">02</span>
+                        <h3>Design.</h3>
+                        <p>
+                            Develop a technology architecture around
+                            your organization's needs.
+                        </p>
+                    </article>
+
+                    <article class="process-card reveal">
+                        <span class="process-number">03</span>
+                        <h3>Deploy.</h3>
+                        <p>
+                            Implement dependable systems with
+                            professional technical expertise.
+                        </p>
+                    </article>
+
+                    <article class="process-card reveal">
+                        <span class="process-number">04</span>
+                        <h3>Support.</h3>
+                        <p>
+                            Support your infrastructure, reliability
+                            and future technology requirements.
+                        </p>
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- ENERGY FEATURE -->
+
+        <section id="energy" class="section energy-section">
+
+            <div class="container">
+
+                <div class="section-label reveal">
+                    <span>07 / ENERGY SOLUTIONS</span>
+                    <span>POWERING TOMORROW</span>
+                </div>
+
+                <div class="energy-layout">
+
+                    <div class="energy-art reveal">
+
+                        <img
+                            src="https://www.netpac.com.pk/assets/icons/tl-infra.png"
+                            alt="NETPAC infrastructure and power protection solutions"
+                            loading="lazy">
+
+                        <div class="image-tag">
+                            <i class="signal"></i>
+                            INTELLIGENT INFRASTRUCTURE
+                        </div>
+
+                    </div>
+
+                    <div class="reveal">
+
+                        <span class="eyebrow">RELIABLE ENERGY</span>
+
+                        <h2>
+                            Powering<br>
+                            <em>possibilities.</em>
+                        </h2>
+
+                        <p class="lead">
+                            Discover solar, energy storage and backup
+                            power technologies for modern environments.
+                        </p>
+
+                        <div class="feature-tags">
+                            <span>Solar Inverters</span>
+                            <span>LiFePO4 Batteries</span>
+                            <span>Hybrid Systems</span>
+                            <span>Power Protection</span>
+                        </div>
+
+                        <a href="#contact" class="button primary">
+                            Explore Energy Solutions
+                            <span class="arrow-circle">↗</span>
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        
+
+        <!-- ====================================
+             INTERACTIVE PAKISTAN MAP
+        ===================================== -->
+
+        <section id="presence" class="section presence-section">
+
+            <div class="presence-glow"></div>
+
+            <div class="container">
+
+                <div class="section-label reveal">
+                    <span>09 / NATIONAL FOOTPRINT</span>
+                    <span>PAKISTAN / PK</span>
+                </div>
+
+                <div class="presence-heading reveal">
+
+                    <span class="eyebrow">
+                        <i class="signal"></i>
+                        PRESENCE ACROSS PAKISTAN
+                    </span>
+
+                    <h2>
+                        National reach.<br>
+                        <em>Local expertise.</em>
+                    </h2>
+
+                    <p class="lead">
+                        From our Lahore head office, NETPAC delivers
+                        and supports enterprise infrastructure nationwide.
+                    </p>
+
+                </div>
+
+                <div class="map-stats reveal">
+
+                    <div>
+                        <strong data-count="10">10</strong>
+                        <span>Mapped Locations</span>
+                    </div>
+
+                    <div>
+                        <strong data-count="4">4</strong>
+                        <span>Provinces</span>
+                    </div>
+
+                    <div>
+                        <strong data-count="1">1</strong>
+                        <span>Connected Network</span>
+                    </div>
+
+                </div>
+
+                <div id="provinceFilters"
+                    class="filters province-filters reveal">
+                </div>
+
+                <div class="network-layout">
+
+                    <div class="network-panel reveal">
+
+                        <div class="map-topbar">
+
+                            <span>
+                                <i class="signal"></i>
+                                NETPAC NATIONAL NETWORK
+                            </span>
+
+                            <button id="playMap"
+                                class="small-button"
+                                aria-pressed="true">
+                                Pause II
+                            </button>
+
+                        </div>
+
+                        <div id="networkStage" class="network-stage">
+
+                            <!-- ORIGINAL OFFICIAL NETPAC MAP -->
+
+                            <img
+                                id="pakistanMap"
+                                src="https://www.netpac.com.pk/assets/map/pakistan-map-v2.png"
+                                alt="NETPAC locations across Pakistan"
+                                width="911"
+                                height="1004"
+                                loading="lazy">
+
+                            <!-- ANIMATED CONNECTIONS -->
+
+                            <svg id="networkRoutes"
+                                viewBox="0 0 911 1004"
+                                preserveAspectRatio="none"
+                                aria-hidden="true">
+                            </svg>
+
+                            <!-- PROVINCE NAMES -->
+
+                            <div id="provinceLabels"></div>
+
+                            <!-- INTERACTIVE CITY MARKERS -->
+
+                            <div id="cityMarkers"></div>
+
+                            <div class="map-scan"></div>
+
+                        </div>
+
+                        <div class="map-legend">
+
+                            <span>
+                                <i class="legend-dot head"></i>
+                                Lahore Head Office
+                            </span>
+
+                            <span>
+                                <i class="legend-dot regional"></i>
+                                Other Locations
+                            </span>
+
+                            <button id="expandMap" class="small-button">
+                                Full Map ↗
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                    <aside class="network-sidebar reveal">
+
+                        <div class="city-spotlight">
+
+                            <div class="spotlight-top">
+                                <span class="eyebrow">
+                                    <i class="signal"></i>
+                                    LOCATION SPOTLIGHT
+                                </span>
+
+                                <span id="cityIndex" class="micro">
+                                    01 / 10
+                                </span>
+                            </div>
+
+                            <div id="cityInformation"
+                                class="city-information">
+
+                                <span id="activeProvince">PUNJAB</span>
+
+                                <h3 id="activeCity">Lahore</h3>
+
+                                <p id="activeOffice">Head Office</p>
+
+                                <p id="activeAddress" class="muted">
+                                    Hali Road, Gulberg 3, Lahore
+                                </p>
+
+                            </div>
+
+                            <a id="cityMapLink"
+                               href="https://www.google.com/maps/search/NETPAC+Lahore"
+                               target="_blank"
+                               rel="noopener"
+                               class="text-link">
+                                Explore Location ↗
+                            </a>
+
+                            <div class="city-progress">
+                                <div id="cityProgressBar"></div>
+                            </div>
+
+                        </div>
+
+                        <div class="office-directory">
+
+                            <div class="directory-heading">
+                                <span>LOCATION DIRECTORY</span>
+                                <span id="officeCount">10 LOCATIONS</span>
+                            </div>
+
+                            <div id="officeList"></div>
+
+                        </div>
+
+                    </aside>
+
+                </div>
+
+                <div class="presence-cta reveal">
+
+                    <div>
+                        <span class="eyebrow">
+                            CONNECTED. EVERYWHERE.
+                        </span>
+
+                        <h3>
+                            Wherever you are,<br>
+                            we're connected.
+                        </h3>
+                    </div>
+
+                    <a href="#contact" class="button primary magnetic">
+                        Connect With Our Team
+                        <span class="arrow-circle">↗</span>
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- CONTACT -->
+
+        <section id="contact" class="section alternate">
+
+            <div class="container">
+
+                <div class="section-label reveal">
+                    <span>08 / CONTACT US</span>
+                    <span>LET'S BUILD WHAT'S NEXT</span>
+                </div>
+
+                <h2 class="reveal">
+                    Great things begin<br>
+                    with a <em>conversation.</em>
+                </h2>
+
+                <div class="contact-grid">
+
+                    <div class="contact-info reveal">
+
+                        <p class="lead">
+                            Let's discuss your next infrastructure project.
+                        </p>
+
+                        <div class="contact-item">
+                            <small>CALL US</small>
+                            <a href="tel:+9242111638722">
+                                +92 42 111 638 722
+                            </a>
+                        </div>
+
+                        <div class="contact-item">
+                            <small>EMAIL ADDRESS</small>
+                            <a href="mailto:corporate@netpac.com.pk">
+                                corporate@netpac.com.pk
+                            </a>
+                        </div>
+
+                        <div class="contact-item">
+                            <small>HEAD OFFICE — LAHORE</small>
+                            <p>
+                                Office #4, Block E-1, Commercial Syed
+                                Shamshaad Haider, Hali Road, Gulberg 3,
+                                Lahore, Pakistan.
+                            </p>
+                        </div>
+
+                        <div class="contact-item">
+                            <small>BUSINESS HOURS</small>
+                            <p>Monday – Saturday<br>9:00 AM – 6:00 PM</p>
+                        </div>
+
+                        <a href="https://wa.me/923018440156"
+                           target="_blank"
+                           rel="noopener"
+                           class="button secondary">
+                            Chat on WhatsApp ↗
+                        </a>
+
+                    </div>
+
+                    <form id="contactForm" class="contact-form reveal">
+
+                        <span class="eyebrow">PROJECT ENQUIRY</span>
+
+                        <h3>Tell us what you need.</h3>
+
+                        <div class="form-row">
+
+                            <label>
+                                Full Name
+                                <input name="name"
+                                    autocomplete="name"
+                                    placeholder="Your name"
+                                    required>
+                            </label>
+
+                            <label>
+                                Company
+                                <input name="company"
+                                    autocomplete="organization"
+                                    placeholder="Company name">
+                            </label>
+
+                        </div>
+
+                        <label>
+                            Email Address
+                            <input name="email"
+                                type="email"
+                                autocomplete="email"
+                                placeholder="name@company.com"
+                                required>
+                        </label>
+
+                        <label>
+                            Phone Number
+                            <input name="phone"
+                                type="tel"
+                                autocomplete="tel"
+                                placeholder="+92">
+                        </label>
+
+                        <label>
+                            Interested In
+                            <select name="interest" required>
+                                <option value="">Select a solution</option>
+                                <option>Enterprise Networking</option>
+                                <option>Security & Surveillance</option>
+                                <option>Unified Communications</option>
+                                <option>Fiber & Infrastructure</option>
+                                <option>Data Center</option>
+                                <option>Cloud & Connectivity</option>
+                                <option>Solar & Power</option>
+                                <option>Product Quotation</option>
+                                <option>Become a Partner</option>
+                            </select>
+                        </label>
+
+                        <label>
+                            Project Details
+                            <textarea name="message"
+                                rows="5"
+                                placeholder="Tell us about your project..."
+                                required></textarea>
+                        </label>
+
+                        <button type="submit" class="button primary">
+                            Continue to WhatsApp
+                            <span class="arrow-circle">↗</span>
+                        </button>
+
+                        <small class="muted">
+                            Your enquiry will open in WhatsApp for you to send.
+                        </small>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <div class="container">
+
+            <div class="footer-grid">
+
+                <div class="footer-brand">
+
+                    <img src="assets/netpac-logo.webp" alt="NETPAC">
+
+                    <p>
+                        Networking & Business Communications.<br>
+                        Engineering a connected tomorrow.
+                    </p>
+
+                    <a href="tel:+9242111638722" class="text-link">
+                        +92 42 111 638 722
+                    </a>
+
+                </div>
+
+                <div class="footer-column">
+                    <h4>Company</h4>
+                    <a href="#about">About Us</a>
+                    <a href="#solutions">Solutions</a>
+                    <a href="#brands">Brands</a>
+                    <a href="#presence">Our Presence</a>
+                </div>
+
+                <div class="footer-column">
+                    <h4>Explore</h4>
+                    <a href="#products">Products</a>
+                    <a href="#industries">Industries</a>
+                    <a href="#energy">Energy Solutions</a>
+                    <a href="#contact">Become a Partner</a>
+                </div>
+
+                <div class="footer-column">
+                    <h4>Connect</h4>
+
+                    <a href="https://www.facebook.com/netpacpk"
+                       target="_blank" rel="noopener">
+                        Facebook ↗
+                    </a>
+
+                    <a href="https://www.linkedin.com/company/netpac/"
+                       target="_blank" rel="noopener">
+                        LinkedIn ↗
+                    </a>
+
+                    <a href="https://wa.me/923018440156"
+                       target="_blank" rel="noopener">
+                        WhatsApp ↗
+                    </a>
+
+                    <a href="https://www.netpac.com.pk/">
+                        Official Website ↗
+                    </a>
+                </div>
+
+            </div>
+
+            <div class="footer-wordmark" aria-hidden="true">
+                NETPAC<span>.</span>
+            </div>
+
+            <div class="footer-bottom">
+                <span>
+                    © <span id="year"></span> NETPAC.
+                    All Rights Reserved.
+                </span>
+
+                <span>ENGINEERED FOR TOMORROW.</span>
+
+                <a href="#home">BACK TO TOP ↑</a>
+            </div>
+
+        </div>
+
+    </footer>
+
+    <!-- FULLSCREEN MAP DIALOG -->
+
+    <dialog id="mapDialog">
+
+        <div class="dialog-header">
+            <span>NETPAC / NATIONAL PRESENCE</span>
+
+            <button id="closeMap" class="icon-button"
+                aria-label="Close map">✕</button>
+        </div>
+
+        <img
+            src="https://www.netpac.com.pk/assets/map/pakistan-map-v2.png"
+            alt="Full NETPAC Pakistan presence map">
+
+    </dialog>
+
+    <!-- SOLUTION DETAILS DIALOG -->
+
+    <dialog id="solutionDialog">
+
+        <div class="dialog-header">
+            <span>NETPAC / SOLUTION DETAILS</span>
+
+            <button id="closeSolution" class="icon-button"
+                aria-label="Close solution details">✕</button>
+        </div>
+
+        <div id="solutionDetails"></div>
+
+    </dialog>
+
+    <!-- FLOATING CONTROLS -->
+
+    <button id="backToTop" aria-label="Back to top">↑</button>
+
+    <a href="https://wa.me/923018440156"
+       class="whatsapp"
+       target="_blank"
+       rel="noopener"
+       aria-label="Contact NETPAC on WhatsApp">
+
+        <svg viewBox="0 0 24 24" fill="none"
+             stroke="currentColor" stroke-width="1.7">
+            <path d="M21 11.5a9 9 0 0 1-13.3 7.9L3 21l1.6-4.7A9 9 0 1 1 21 11.5Z"/>
+            <path d="M8 7c-2 4 3 9 7 9l2-2-3-2-1 1c-2-1-3-2-3-4l-2-2Z"/>
+        </svg>
+
+    </a>
+
+</body>
+</html>
